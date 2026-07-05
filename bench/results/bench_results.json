@@ -1,0 +1,42 @@
+{
+  "budgets": [
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "mnemosyne_scores": [
+    0.43333333333333335,
+    0.43333333333333335,
+    0.43333333333333335,
+    0.43333333333333335,
+    0.43333333333333335
+  ],
+  "fullcontext_scores": [
+    0.4,
+    0.788888888888889,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "vanillarag_scores": [
+    0.5,
+    0.9,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "forgetting_quality": {
+    "noise_total": 15,
+    "noise_forgotten": 0,
+    "noise_forgotten_pct": 0.0,
+    "important_retained": 0,
+    "forgetting_counts": {
+      "soft_deleted": 16,
+      "archived": 0,
+      "pruned": 0,
+      "active": 59
+    }
+  }
+}
