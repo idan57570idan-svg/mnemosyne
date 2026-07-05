@@ -6,6 +6,8 @@ Mnemosyne is a **biologically-inspired, tiered memory layer** that gives any Qwe
 
 Built for the **Global AI Hackathon with Qwen Cloud — Track 1: MemoryAgent**.
 
+![Architecture](submission_assets/architecture.png)
+
 ---
 
 ## The Problem

@@ -5,8 +5,11 @@ __pycache__/
 *.egg-info/
 dist/
 build/
-*.mp4
 *.mp3
-submission_assets/*.png
+submission_assets/voiceover.mp3
+submission_assets/raw_visuals.mp4
+submission_assets/screenshot_demo.db
+submission_assets/generate_html_report.py
 .venv/
 venv/
+mnemosyne.db
